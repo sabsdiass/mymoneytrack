@@ -1,0 +1,48 @@
+/* style.css - A Base do Projeto */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f5f4f1;
+    color: #111111;
+    overflow-x: hidden;
+    overflow-y: auto;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+:root {
+    --color-bg: #0f172a;
+    --color-surface: #1e293b;
+    --color-primary: #38bdf8;
+    --color-success: #22c55e;
+    --color-warning: #f59e0b;
+    --color-danger: #ef4444;
+    --text-main: #e2e8f0;
+    --text-muted: #94a3b8;
+    --border-radius: 8px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    font-weight: 500;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.card {
+    background-color: var(--color-surface);
+    padding: 20px;
+    border-radius: var(--border-radius);
+}

@@ -1,0 +1,491 @@
+body {
+    background: #f5f4f1;
+    color: #111111;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.dashboard-page {
+    min-height: 100vh;
+    position: relative;
+    padding: 42px 36px 48px;
+}
+
+.dashboard-shell {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1320px;
+    margin: 0 auto;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 28px;
+}
+
+.dashboard-brand {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.dashboard-tag {
+    text-transform: uppercase;
+    font-size: 16px;
+    letter-spacing: 2px;
+    color: #696969;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.dashboard-title {
+    font-size: 76px;
+    line-height: 0.92;
+    letter-spacing: -2.5px;
+    font-weight: 700;
+    color: #111111;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.dashboard-top-actions {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding-top: 12px;
+}
+
+/* MENU DO USUÁRIO */
+.user-menu-wrapper {
+    position: relative;
+}
+
+.user-menu-trigger {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: transparent;
+    color: #111111;
+    padding: 10px 14px;
+    border-radius: 999px;
+    border: 1px solid #d7d2cb;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.user-menu-trigger:hover {
+    background: rgba(255, 255, 255, 0.55);
+}
+
+.user-icon {
+    width: 18px;
+    height: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.user-icon svg {
+    width: 18px;
+    height: 18px;
+    fill: #111111;
+}
+
+.user-name {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    color: #444444;
+}
+
+.user-dropdown {
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    min-width: 190px;
+    background: rgba(255, 255, 255, 0.94);
+    border: 1px solid #dfdbd4;
+    border-radius: 18px;
+    padding: 16px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+    display: none;
+    z-index: 50;
+}
+
+.user-dropdown.open {
+    display: block;
+}
+
+.user-role-label {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    color: #7d7d7d;
+    margin-bottom: 6px;
+}
+
+.user-role-value {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 15px;
+    color: #111111;
+    margin-bottom: 14px;
+}
+
+.logout-button {
+    width: 100%;
+    background: #111111;
+    color: #ffffff;
+    border-radius: 999px;
+    padding: 12px 18px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* NOTIFICAÇÕES */
+.notifications-trigger {
+    position: relative;
+}
+
+.notifications-button {
+    background: transparent;
+    color: #111111;
+    padding: 10px 16px;
+    border-radius: 999px;
+    border: 1px solid #d7d2cb;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.notifications-button:hover {
+    background: rgba(255, 255, 255, 0.55);
+}
+
+.notifications-popover {
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    width: 320px;
+    background: rgba(255, 255, 255, 0.95);
+    border: 1px solid #dfdbd4;
+    border-radius: 20px;
+    padding: 18px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+    display: none;
+    z-index: 50;
+}
+
+.notifications-trigger:hover .notifications-popover {
+    display: block;
+}
+
+.popover-title {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    color: #7d7d7d;
+    margin-bottom: 10px;
+}
+
+.notifications-list {
+    list-style: none;
+}
+
+.notifications-list li {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: #c07119;
+    padding: 10px 0;
+    border-bottom: 1px solid #e6e3dd;
+    font-size: 14px;
+}
+
+.notifications-list li:last-child {
+    border-bottom: none;
+}
+
+/* CALENDÁRIO E GLOW */
+.calendar-section {
+    margin-bottom: 34px;
+    padding: 0;
+    background: transparent;
+}
+
+.dashboard-glow {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(70px);
+    opacity: 0.45;
+    pointer-events: none;
+}
+
+.dashboard-glow-left {
+    width: 260px;
+    height: 260px;
+    background: rgba(178, 160, 255, 0.20);
+    left: 3%;
+    bottom: 6%;
+}
+
+.dashboard-glow-right {
+    width: 220px;
+    height: 220px;
+    background: rgba(130, 180, 255, 0.16);
+    right: 8%;
+    top: 8%;
+}
+
+/* FULLCALENDAR */
+.fc {
+    color: #111111;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.fc .fc-toolbar-title {
+    font-size: 48px;
+    font-weight: 700;
+    letter-spacing: -1.5px;
+    color: #111111;
+}
+
+.fc .fc-button {
+    background: transparent !important;
+    color: #111111 !important;
+    border: 1px solid #d4d0ca !important;
+    border-radius: 999px !important;
+    padding: 10px 16px !important;
+    text-transform: lowercase !important;
+    font-weight: 500 !important;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
+}
+
+.fc .fc-button:hover {
+    background: rgba(255, 255, 255, 0.55) !important;
+}
+
+.fc .fc-button-primary:not(:disabled).fc-button-active {
+    background: #111111 !important;
+    color: #ffffff !important;
+}
+
+/* EVENTOS - SUAS CORES ORIGINAIS REUPERADAS */
+.fc-h-event {
+    background: #111111;
+    border: none;
+    color: #ffffff;
+    border-radius: 999px;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 500;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.event-income {
+    background-color: #a7c019 !important;
+}
+
+.event-expense {
+    background-color: #c07119 !important;
+}
+
+/* SALDO */
+.calendar-balance-box {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 4px;
+    min-width: 170px;
+}
+
+.calendar-balance-label {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    color: #7d7d7d;
+}
+
+.calendar-balance-value {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 50px;
+    line-height: 1;
+    font-weight: 700;
+}
+
+.balance-positive {
+    color: #a7c019 !important;
+}
+
+.balance-negative {
+    color: #c07119 !important;
+}
+
+.balance-zero {
+    color: #fbbf24 !important;
+}
+
+/* BOTÃO '+' */
+.day-add-btn {
+    position: absolute;
+    right: 8px;
+    bottom: 8px;
+    background: #111111;
+    color: #ffffff;
+    border-radius: 999px;
+    padding: 6px 10px;
+    font-size: 11px;
+    opacity: 0;
+    transition: 0.18s ease;
+    cursor: pointer;
+}
+
+.fc-daygrid-day-frame:hover .day-add-btn {
+    opacity: 1;
+}
+
+/* MODAL */
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(17, 17, 17, 0.25);
+    backdrop-filter: blur(4px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 100;
+}
+
+.modal-overlay.open {
+    display: flex;
+}
+
+.movement-modal {
+    width: 100%;
+    max-width: 460px;
+    background: #f7f5f1;
+    border: 1px solid #ddd8d2;
+    border-radius: 28px;
+    padding: 30px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
+    position: relative;
+}
+
+.modal-close-btn {
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    background: transparent;
+    border: none;
+    font-size: 24px;
+    color: #999;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.modal-header h3 {
+    font-size: 25px;
+    color: #111111;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    margin-bottom: 25px;
+    margin-top: 15px;
+}
+
+.modal-tag {
+    text-transform: uppercase;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #696969;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.movement-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-group input,
+.form-group select {
+    height: 48px;
+    border: 1px solid #d9d4cd;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.78);
+    padding: 0 14px;
+    font-size: 14px;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: #111111;
+}
+
+.modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.secondary-btn {
+    background: transparent;
+    color: #111111;
+    border: 1px solid #d7d2cb;
+    border-radius: 999px;
+    padding: 12px 18px;
+    cursor: pointer;
+}
+
+.primary-btn {
+    background: #111111;
+    color: #ffffff;
+    border-radius: 999px;
+    padding: 12px 18px;
+    cursor: pointer;
+    border: none;
+}
+
+/* ESTILIZAÇÃO UNIFICADA DO BOTÃO DELETE */
+.delete-btn {
+    border-radius: 999px !important; /* Força o formato pílula igual aos outros */
+    padding: 12px 24px !important;
+    border: none !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    transition: all 0.2s ease;
+}
+
+/* Quando o JS identificar ADMIN ou SUPER, ele vai aplicar esta classe: */
+.delete-btn.role-allowed {
+    background-color: #d42e2e !important; /* Vermelho que você pediu */
+    color: #ffffff !important;
+    cursor: pointer !important;
+    pointer-events: auto !important; /* Libera o clique */
+    display: block !important;
+}
+
+/* Quando o JS identificar USER ou se ainda estiver carregando (...): */
+.delete-btn.role-denied {
+    background-color: #dcdcdc !important; /* Cinza desativado */
+    color: #9e9e9e !important;
+    cursor: not-allowed !important;
+    pointer-events: none !important; /* Bloqueia o clique completamente */
+}
+
+@media (max-width: 900px) {
+    .dashboard-title {
+        font-size: 52px;
+    }
+
+    .fc .fc-toolbar-title {
+        font-size: 34px;
+    }
+
+    .calendar-balance-value {
+        font-size: 40px;
+    }
+}

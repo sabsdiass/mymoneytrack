@@ -1,0 +1,141 @@
+body {
+    background: #f5f4f1;
+    color: #111111;
+    overflow: hidden;
+}
+
+.login-page {
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.login-wrapper {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 520px;
+    text-align: center;
+}
+
+.login-tag {
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #7a7a7a;
+    margin-bottom: 18px;
+}
+
+.login-title {
+    font-size: 72px;
+    line-height: 0.95;
+    font-weight: 700;
+    letter-spacing: -2px;
+    margin-bottom: 20px;
+    color: #111111;
+}
+
+.login-description {
+    max-width: 420px;
+    margin: 0 auto 40px;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #5a5a5a;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-top: 10px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.form-group label {
+    font-size: 13px;
+    margin-bottom: 8px;
+    color: #444444;
+}
+
+.form-group input {
+    height: 52px;
+    border: 1px solid #d8d8d8;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.7);
+    padding: 0 16px;
+    font-size: 15px;
+    color: #111111;
+    outline: none;
+    transition: 0.2s ease;
+}
+
+.form-group input::placeholder {
+    color: #9a9a9a;
+}
+
+.form-group input:focus {
+    border-color: #111111;
+    background: #ffffff;
+}
+
+.login-button {
+    height: 54px;
+    margin-top: 6px;
+    border-radius: 14px;
+    background: #111111;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.login-button:hover {
+    opacity: 0.92;
+}
+
+.login-glow {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(60px);
+    opacity: 0.6;
+}
+
+.login-glow-left {
+    width: 280px;
+    height: 280px;
+    background: rgba(178, 160, 255, 0.35);
+    left: 10%;
+    bottom: 10%;
+}
+
+.login-glow-right {
+    width: 240px;
+    height: 240px;
+    background: rgba(130, 180, 255, 0.28);
+    right: 12%;
+    top: 18%;
+}
+
+@media (max-width: 768px) {
+    .login-title {
+        font-size: 52px;
+    }
+
+    .login-description {
+        font-size: 16px;
+        margin-bottom: 32px;
+    }
+
+    .form-group input,
+    .login-button {
+        height: 48px;
+    }
+}
