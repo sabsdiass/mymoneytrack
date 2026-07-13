@@ -33,6 +33,7 @@ public class UpdateMovementService {
                     .map(r -> r.getAuthority().replace("ROLE_", ""))
                     .orElse("USER");
 
+            // SUPER tem a autorização de editar o movimento
             if (role.equals("SUPERADMIN")) {
 
                 String actor = "SUPER";

@@ -8,9 +8,9 @@ import java.time.LocalDate;
 
 @Entity
 @Table(name = "movements")
-@Data // Cria Getters, Setters, equals, hashCode e toString automaticamente!
-@NoArgsConstructor // Cria o construtor vazio (que o Hibernate exige)
-@AllArgsConstructor // Cria o construtor com todos os campos (útil para nós)
+@Data
+@NoArgsConstructor
+@AllArgsConstructor // Cria o construtor com todos os campos
 public class Movement {
 
     @Id

@@ -27,7 +27,7 @@ public class CreateMovementService {
                 .map(r -> r.getAuthority().replace("ROLE_", ""))
                 .orElse("USER");
 
-        // SE FOR ADMIN OU SUPER → CRIA NOTIFICAÇÃO PARA USER
+        // SE FOR ADMIN OU SUPER ELE CRIA NOTIFICAÇÃO PRO USER
         if (role.equals("ADMIN") || role.equals("SUPERADMIN")) {
 
             String actor = role.equals("SUPERADMIN") ? "SUPER" : role;

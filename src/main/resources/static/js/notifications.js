@@ -24,16 +24,16 @@ document.addEventListener("DOMContentLoaded", function () {
             now.getHours().toString().padStart(2, '0') + ":" +
             now.getMinutes().toString().padStart(2, '0');
 
-        let prefix = "ℹ️ ";
+        let prefix = "";
 
         if (type === 'success') {
-            prefix = "✅ ";
+            prefix = "";
             li.style.color = "#4ade80";
         } else if (type === 'error') {
-            prefix = "🚫 ";
+            prefix = "";
             li.style.color = "#f87171";
         } else if (type === 'warning') {
-            prefix = "⚠️ ";
+            prefix = "";
             li.style.color = "#fbbf24";
         }
 
@@ -73,17 +73,17 @@ document.addEventListener("DOMContentLoaded", function () {
 
             const li = document.createElement("li");
 
-            let prefix = "ℹ️ ";
+            let prefix = "";
             let color = "#4f4f4f";
 
             if (notification.type === "success") {
-                prefix = "✅ ";
+                prefix = "";
                 color = "#4ade80";
             } else if (notification.type === "error") {
-                prefix = "🚫 ";
+                prefix = "";
                 color = "#f87171";
             } else if (notification.type === "warning") {
-                prefix = "⚠️ ";
+                prefix = "";
                 color = "#fbbf24";
             }
 
