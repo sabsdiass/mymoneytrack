@@ -58,7 +58,7 @@ public class SecurityConfig {
                         .permitAll()
                 )
 
-                // Mantém suporte para autenticação básica (bom para testar no Postman/Insomnia)
+                // Suporte para autenticação básica
                 .httpBasic(Customizer.withDefaults());
 
         return http.build();
@@ -67,21 +67,21 @@ public class SecurityConfig {
     // 6. USUÁRIOS DE TESTE (DIRETO NA MEMÓRIA)
     @Bean
     public UserDetailsService userDetailsService() {
-        // Papel: Básico
+        // Usuário Básico
         UserDetails basico = User.withDefaultPasswordEncoder()
                 .username("user@teste.com")
                 .password("123")
                 .roles("USER")
                 .build();
 
-        // Papel: Admin
+        // Admin
         UserDetails admin = User.withDefaultPasswordEncoder()
                 .username("admin@teste.com")
                 .password("123")
                 .roles("ADMIN")
                 .build();
 
-        // Papel: SuperAdmin
+        // SuperAdmin
         UserDetails superAdmin = User.withDefaultPasswordEncoder()
                 .username("super@teste.com")
                 .password("123")

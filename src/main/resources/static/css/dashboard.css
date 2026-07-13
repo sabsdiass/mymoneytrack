@@ -269,7 +269,7 @@ body {
     color: #ffffff !important;
 }
 
-/* EVENTOS - SUAS CORES ORIGINAIS REUPERADAS */
+/* EVENTOS */
 .fc-h-event {
     background: #111111;
     border: none;
@@ -325,7 +325,7 @@ body {
     color: #fbbf24 !important;
 }
 
-/* BOTÃO '+' */
+/* '+' */
 .day-add-btn {
     position: absolute;
     right: 8px;
@@ -449,7 +449,7 @@ body {
     border: none;
 }
 
-/* ESTILIZAÇÃO UNIFICADA DO BOTÃO DELETE */
+/* BOTÃO DELETE */
 .delete-btn {
     border-radius: 999px !important; /* Força o formato pílula igual aos outros */
     padding: 12px 24px !important;
@@ -461,7 +461,7 @@ body {
 
 /* Quando o JS identificar ADMIN ou SUPER, ele vai aplicar esta classe: */
 .delete-btn.role-allowed {
-    background-color: #d42e2e !important; /* Vermelho que você pediu */
+    background-color: #d42e2e !important;
     color: #ffffff !important;
     cursor: pointer !important;
     pointer-events: auto !important; /* Libera o clique */

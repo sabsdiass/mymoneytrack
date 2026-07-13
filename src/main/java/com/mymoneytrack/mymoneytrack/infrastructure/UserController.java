@@ -24,8 +24,7 @@ public class UserController {
             // Pega o nome do usuário (e-mail ou username)
             user.put("name", auth.getName());
 
-            // Pega a primeira Role (ex: ROLE_ADMIN, ROLE_USER)
-            // Usamos o replace para tirar o prefixo "ROLE_" e aparecer limpo no seu topo
+            // Uso do replace para tirar o prefixo "ROLE_" e aparecer limpo no topo
             String role = auth.getAuthorities().stream()
                     .findFirst()
                     .map(r -> r.getAuthority().replace("ROLE_", ""))
